@@ -24,4 +24,4 @@ Mobily Gateway https://mobily.ws/sms/index.php
 * Add Support to All Message functionality (delete Message, Send Message with Template, Balance Check) 1 MD
 * Sender Name and New Mobile functionality 2 MD
 * Account Management functionality 1 MD
-* Integration with RightNow and Testing  1 MD
+* Integration with RightNow and Testing  2 MD
