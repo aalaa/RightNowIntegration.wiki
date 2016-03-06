@@ -18,7 +18,7 @@ Mobily Gateway https://mobily.ws/sms/index.php
 11. Add Alphabetical Name as Sender Name
 12. Verify Alphabetical Name as Sender Name
 
-Estimate for this Project
+# Estimate for this Project
 
 * Basic Integration (Start by Check Availability, Send Message) 3 MD
 * Add Support to All Message functionality (delete Message, Send Message with Template, Balance Check) 1 MD
